@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """OneMore CLI — Apple HIG design intelligence search."""
+from __future__ import annotations  # keep `str | None` annotations valid on Python 3.9
 import argparse
 import json
 import sys

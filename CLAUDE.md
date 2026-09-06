@@ -10,7 +10,7 @@ OneMore is an Apple Human Interface Guidelines (HIG) design intelligence skill f
 
 ## Tech Stack
 
-- **Core:** Python 3.10+ (stdlib only), BM25 search engine over CSV databases
+- **Core:** Python 3.9+ (stdlib only), BM25 search engine over CSV databases
 - **Skill:** SKILL.md orchestrator + 6 specialized agents
 - **Website:** Pure HTML/CSS/JS, zero external dependencies, GitHub Pages
 
@@ -28,7 +28,7 @@ agents/            — 6 specialized agents:
 docs/              — 4 rules files + Apple patterns analysis
 scripts/           — Python CLI (search.py, core.py, design_system.py, exporter.py, platforms.py, redesign.py)
 data/              — 34 CSV files (foundations, components, patterns, platforms, stacks, audit, reasoning)
-tests/             — 146 tests (pytest)
+tests/             — 153 tests (pytest)
 showcase/demos/    — 12 HTML showcase demos
 index.html         — Landing page (GitHub Pages)
 ```
@@ -45,7 +45,7 @@ index.html         — Landing page (GitHub Pages)
 ## Commands
 
 ```bash
-python3 -m pytest tests/ -v              # Run tests (146 should pass)
+python3 -m pytest tests/ -v              # Run tests (153 should pass)
 python3 scripts/search.py "button" -d controls   # Search components
 python3 scripts/search.py init --list             # Show AI platform status
 python3 scripts/search.py export --list           # Show export formats
