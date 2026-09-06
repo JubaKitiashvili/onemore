@@ -14,6 +14,8 @@ OneMore is an Apple Human Interface Guidelines (HIG) design intelligence skill f
 
 ## Quick Start
 
+> **Requires** Node.js ≥ 16 and Python ≥ 3.9 — `onemore` is a thin Node wrapper around a Python CLI (macOS ships 3.9; `brew install python` for newer).
+
 ```bash
 # Install for Claude Code
 npx onemore-design init
@@ -192,7 +194,7 @@ agents/               — 6 specialized agents
 docs/                 — Design rules (craft, animation, design-system, vision, visual, patterns)
 scripts/              — Python CLI + Gemini/OpenAI video analysis
 data/                 — 34 CSV databases (foundations, components, patterns, platforms)
-tests/                — 146 tests
+tests/                — 153 tests
 showcase/demos/       — 13 HTML showcase demos
 index.html            — Landing page (GitHub Pages)
 ```
@@ -204,7 +206,7 @@ index.html            — Landing page (GitHub Pages)
 ```bash
 git clone https://github.com/JubaKitiashvili/onemore.git
 cd onemore
-python3 -m pytest tests/ -v  # 146 tests should pass
+python3 -m pytest tests/ -v  # 153 tests should pass
 ```
 
 ---
